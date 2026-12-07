@@ -14,6 +14,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # One cat, one name, one reason: Toast, found warm behind the toaster.
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
